@@ -69,6 +69,7 @@ def rates():
         cells=[plain(c.encode()) for c in re.findall('<td.*?>(.*?)</td>', tr,re.S)]
         if len(cells)!=6: continue
         if cells[0]: year=int(cells[0])
+        if year is None: raise ValueError('ECB table is missing its initial year')
         if year<2008: break
         day,month,*_=cells[1].split()
         date=dt.datetime.strptime(f'{year} {day} {month[:3]}','%Y %d %b').date()

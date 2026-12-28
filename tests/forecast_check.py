@@ -15,14 +15,14 @@ def build(year,iso,rich,rate):
 
 def dot(u,v):return fsum(a*b for a,b in zip(u,v,strict=True))
 def solve(train,penalty):
-    A=[[1]+x for x,y in train]; y=[y for x,y in train]; n=len(A[0]);Q=[];R=[[0]*n for _ in range(n)]
+    A=[[1]+x for x,y in train]; y=[y for x,y in train]; n=len(A[0]);Q=[];R=[[0.0]*n for _ in range(n)]
     for i in range(1,n):
-        row=[0]*n;row[i]=sqrt(penalty); A.append(row);y.append(0)
+        row=[0.0]*n;row[i]=sqrt(penalty); A.append(row);y.append(0)
     for i,col in enumerate(zip(*A)):
         for j,q in enumerate(Q):
             R[j][i]=dot(q,col);col=[v-R[j][i]*u for u,v in zip(q,col)]
         R[i][i]=sqrt(dot(col,col));Q.append([v/R[i][i] for v in col])
-    b=[0]*n
+    b=[0.0]*n
     for i in reversed(range(n)): b[i]=(dot(Q[i],y)-dot(b,R[i]))/R[i][i]
     return lambda x:dot([1]+x,b)
 
