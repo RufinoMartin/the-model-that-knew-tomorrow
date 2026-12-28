@@ -1,6 +1,8 @@
 # The Model That Knew Tomorrow
 
-[Standalone HTML](./index.html) · **Rufino Martin · Data & AI Labs · 02**
+**[Open the interactive lab](https://rufinomartin.github.io/the-model-that-knew-tomorrow/)** · **Rufino Martin · Data & AI Labs · 02**
+
+[Break it](https://rufinomartin.github.io/the-model-that-knew-tomorrow/#clock) · [Backtest](https://rufinomartin.github.io/the-model-that-knew-tomorrow/#test) · [Forecast Lab](https://rufinomartin.github.io/the-model-that-knew-tomorrow/#forecast) · [Rating History](https://rufinomartin.github.io/the-model-that-knew-tomorrow/#ratings) · [Data & sources](https://rufinomartin.github.io/the-model-that-knew-tomorrow/#sources)
 
 On 1 May 2012, would you have flagged Spain for review? Eurostat’s April release put the previous year’s deficit at **8.5% of GDP**. A desk with a 9% trigger would have left the file alone. In October the figure changed to **9.4%**. Overwrite April’s number, rerun the May decision and the desk appears to have seen trouble coming.
 
@@ -13,7 +15,7 @@ This interactive study lets you make that mistake on purpose. Then you can trace
 3. **Forecast Lab.** For Greece in 2024, move the ECB rate on the ridge curve. Then exclude the rate entirely. Changing an input leaves the fitted coefficients alone; removing an input retrains the model. Compare ridge with least squares, nearest neighbours, a decision tree and the carry-forward baseline.
 4. **Rating History.** Compare Switzerland with the United States around 16 May 2025. Or inspect Russia in March 2022: a withdrawal ends the line, rather than pushing it down another notch.
 
-Use **Reset lab** to return to the opening case. For offline use, download `index.html` using GitHub’s **Download raw file** button and open it in a modern browser. The page includes the JavaScript, data, charts, fonts and source notes. No account, server or API key is required.
+Use **Reset lab** to return to the opening case. For offline use, download [`index.html`](./index.html) using GitHub’s **Download raw file** button and open it in a modern browser. The page includes the JavaScript, data, charts, fonts and source notes. No account, server or API key is required.
 
 ## Reproduce the results
 
