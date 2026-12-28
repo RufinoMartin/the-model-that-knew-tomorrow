@@ -1,6 +1,6 @@
 # The Model That Knew Tomorrow
 
-[Download the standalone lab](./index.html) · **Rufino Martin · Data & AI Labs · 02**
+[Standalone HTML](./index.html) · **Rufino Martin · Data & AI Labs · 02**
 
 On 1 May 2012, would you have flagged Spain for review? Eurostat’s April release put the previous year’s deficit at **8.5% of GDP**. A desk with a 9% trigger would have left the file alone. In October the figure changed to **9.4%**. Overwrite April’s number, rerun the May decision and the desk appears to have seen trouble coming.
 
@@ -14,6 +14,10 @@ This interactive study lets you make that mistake on purpose. Then you can trace
 4. **Rating History.** Compare Switzerland with the United States around 16 May 2025. Or inspect Russia in March 2022: a withdrawal ends the line, rather than pushing it down another notch.
 
 Use **Reset lab** to return to the opening case. For offline use, download `index.html` using GitHub’s **Download raw file** button and open it in a modern browser. The page includes the JavaScript, data, charts, fonts and source notes. No account, server or API key is required.
+
+## Reproduce the results
+
+Run `python -B build.py --check` from the repository root with Python and Node.js installed. This rebuilds the reader in memory and compares it with `index.html`. See [Methods, data and tests](REPRODUCTION.md) for the release register, numerical checks and optional source audits.
 
 ## What the evidence supports
 

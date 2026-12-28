@@ -1,0 +1,58 @@
+[
+  {
+    "iso": "ES",
+    "fy": 2011,
+    "cut": "2012-05-01",
+    "reported": "2012-06-14",
+    "before": "A3",
+    "after": "Baa3",
+    "direction": "Downgrade",
+    "src": 32,
+    "why": "The report pointed to the cost of supporting banks, market access and a weak economy. A deficit screen sees only part of that picture."
+  },
+  {
+    "iso": "FR",
+    "fy": 2011,
+    "cut": "2012-05-01",
+    "reported": "2012-11-19",
+    "before": "Aaa",
+    "after": "Aa1",
+    "direction": "Downgrade",
+    "src": 33,
+    "why": "The report cited structural obstacles to growth. A country can lose its top rating without ever crossing the desk’s original 9% line."
+  },
+  {
+    "iso": "ES",
+    "fy": 2017,
+    "cut": "2018-04-12",
+    "reported": "2018-04-13",
+    "before": "Baa2",
+    "after": "Baa1",
+    "direction": "Upgrade",
+    "src": 34,
+    "why": "RTVE reported an upgrade on stronger, more balanced growth. Even the first Eurostat release in this pair came after the report. That says nothing about other evidence available to Moody’s."
+  },
+  {
+    "iso": "ES",
+    "fy": 2024,
+    "cut": "2025-05-01",
+    "reported": "2025-09-26",
+    "before": "Baa1",
+    "after": "A3",
+    "direction": "Upgrade",
+    "src": 18,
+    "why": "The report cited more balanced growth, the labour market and stronger banks. The balance ratio rounds to the same figure in both releases, even though the debt ratio changes."
+  },
+  {
+    "iso": "EL",
+    "fy": 2023,
+    "cut": "2024-05-01",
+    "reported": "2024-09-16",
+    "before": "Ba1",
+    "after": "Ba1",
+    "direction": "Hold",
+    "src": 107,
+    "outlet": "Athens24 / Reuters",
+    "why": "The outlook moved from stable to positive. The report cited healthier banks and stronger economic performance than expected. The grade itself did not move."
+  }
+]
